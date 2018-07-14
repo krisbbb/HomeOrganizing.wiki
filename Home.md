@@ -1,8 +1,8 @@
 Welcome to the HomeOrganizing wiki!
 
-
+* [[FAQ]]
 * [[Tips for wiki editing|WikiTips]]
-* [[Issues|https://github.com/krisbbb/HomeOrganizing/issues]] are our todos
+* [[Issues|https://github.com/krisbbb/HomeOrganizing/issues]] are our todos, please create a new one if you have questions.
 * High level plans:
   * Get extra stuff out of the house
   * Set up work space to process
